@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#98E4FF"/><stop offset="1" stop-color="#80B3FF"/></linearGradient>
+    <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#687EFF"/><stop offset="1" stop-color="#546ADB"/></linearGradient>
+    <linearGradient id="crease"><stop stop-color="#364A9F" stop-opacity=".64"/><stop offset="1" stop-color="#364A9F" stop-opacity="0"/></linearGradient>
+    <clipPath id="base"><path d="M122 121h475v786H122z"/></clipPath>
+    <clipPath id="wing"><path d="M597 121h296v786H597z"/></clipPath>
+    <g id="picture">
+      <path fill="url(#sky)" d="M122 121h771v786H122z"/><circle cx="265" cy="276" r="91" fill="#B6FFFA"/>
+      <path fill="#80B3FF" d="M122 684q170-135 392-28t379-16v267H122z"/>
+      <path fill="#687EFF" d="M122 774q290-157 561-53t210 26v160H122z"/>
+      <path fill="url(#ink)" d="M199 575q35-15 67-47c-8-89 16-217 92-301 12-14 22-13 36 2q49 51 77 112 54-14 102-4 28-65 72-124 12-15 26 1c76 82 100 203 86 308q31 32 63 42c-44 139-153 200-303 200-152 0-271-58-318-189z"/>
+      <path fill="#20274C" d="M318 280q19-33 40-53 18-19 36 2l34 43zm299-20 28-47q12-15 26 1 21 23 39 52z"/>
+      <path fill="#B6FFFA" d="M209 598q177-40 295 56 115-108 307-70c-47 126-152 180-294 180-146 0-252-45-308-166z"/>
+      <g fill="#20274C"><rect x="407" y="505" width="29" height="50" rx="14"/><rect x="638" y="501" width="29" height="50" rx="14"/>
+      <path d="M479 620q30-9 56-3 15 3 7 16l-23 29q-7 8-15 0l-27-25q-10-12 2-17z"/></g>
+      <path d="M513 651q4 39-35 46m35-46q1 36 38 42" fill="none" stroke="#20274C" stroke-width="9" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path d="M0 0h1024v1024H0z" fill="#0A5B5F"/>
+  <g transform="rotate(-4 510 508)">
+    <rect x="114" y="125" width="795" height="805" rx="16" fill="#124749"/>
+    <rect x="106" y="106" width="802" height="815" rx="12" fill="#B6FFFA"/>
+    <use href="#picture" clip-path="url(#base)"/>
+    <g clip-path="url(#base)" fill="none" stroke-linejoin="round">
+      <path d="m122 121 60 121h412m-472-121 60 121v549l-60 116m60-116h412" stroke="#225d6a" stroke-opacity=".54" stroke-width="5"/>
+      <path d="m126 124 58 115h410m-409 7v542l408 1" stroke="#c6fff5" stroke-width="4"/>
+    </g>
+    <path fill="url(#crease)" d="M590 132h48v770h-48z"/>
+    <g transform="matrix(.94,.085,-.026,.977,81,-18)">
+      <path d="M590 113h312v801H590z" fill="#466AA4" transform="translate(4 5)"/>
+      <path d="M590 113h312v801H590z" fill="#B6FFFA"/>
+      <use href="#picture" clip-path="url(#wing)"/>
+    </g>
+  </g>
+</svg>
